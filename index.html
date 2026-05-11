@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NOVA — A premium, award-winning tech blog featuring stories on AI, design systems, WebAssembly, modern CSS, and the future of software engineering.">
+  <title>NOVA — Premium Tech Blog</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+  </style>
+</head>
+<body>
+  <div class="page-transition">
+
+    <!-- Animated Background -->
+    <div class="bg-animated">
+      <div class="bg-orb"></div>
+      <div class="bg-orb"></div>
+      <div class="bg-orb"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="navbar-inner">
+        <a href="index.html" class="navbar-brand">NOVA</a>
+        <div class="navbar-links" id="navbar-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html">About</a>
+          <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">☀️</button>
+        </div>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Exploring the future of technology
+        </div>
+        <h1>
+          Stories that
+          <br>
+          <span class="gradient-text">Inspire Innovation</span>
+        </h1>
+        <p>
+          Curated insights on AI, design systems, modern engineering, and the cutting edge of software — crafted for the curious mind.
+        </p>
+        <a href="#posts" class="hero-cta">
+          Explore Posts
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Search & Filter -->
+    <section class="filter-section" id="posts">
+      <div class="filter-wrapper">
+        <div class="search-bar">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="search-input" placeholder="Search articles..." aria-label="Search articles">
+        </div>
+        <div class="category-filters">
+          <button class="filter-btn active" data-category="All">All</button>
+          <button class="filter-btn" data-category="Technology">Technology</button>
+          <button class="filter-btn" data-category="Design">Design</button>
+          <button class="filter-btn" data-category="Engineering">Engineering</button>
+          <button class="filter-btn" data-category="Lifestyle">Lifestyle</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Cards Grid -->
+    <section class="container">
+      <div class="blog-grid" id="blog-grid">
+        <!-- Cards injected by JS -->
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">NOVA</div>
+          <p class="footer-desc">A premium tech blog bringing you curated stories on technology, design, and the future of engineering.</p>
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-icon" aria-label="GitHub">⌨</a>
+            <a href="#" class="social-icon" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-icon" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="#">Technology</a>
+          <a href="#">Design</a>
+          <a href="#">Engineering</a>
+          <a href="#">Lifestyle</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NOVA. All rights reserved.</span>
+        <span>Made with ✦ for the curious</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
